@@ -462,6 +462,7 @@ body.dark-mode .step {
 
 .skills-hero p {
     color: rgba(255, 255, 255, 0.9);
+     color: rgba(19, 19, 19, 0.9);
     font-size: 1.1rem;
     margin-bottom: 30px;
 }
@@ -482,6 +483,7 @@ body.dark-mode .step {
     align-items: center;
     gap: 8px;
     font-weight: 600;
+    color: white; /* Added: Ensures hero text stays white in both modes */
 }
 
 .skills-category {
@@ -490,16 +492,23 @@ body.dark-mode .step {
 
 .skills-category h2 {
     margin-bottom: 15px;
+    color: #333; /* Added: Explicit light mode color for headings */
+    transition: color 0.3s ease; /* Added: Smooth transition */
+}
+
+body.dark-mode .skills-category h2 {
+    color: #f1f1f1; /* Added: Explicit dark mode color for headings */
 }
 
 .category-desc {
     text-align: center;
     font-size: 1.05rem;
-    color: #666;
+    color: #666; /* Light mode color */
     margin-bottom: 50px;
     max-width: 700px;
     margin-left: auto;
     margin-right: auto;
+    transition: color 0.3s ease; /* Added: Forces text to transition back */
 }
 
 body.dark-mode .category-desc {
@@ -510,6 +519,7 @@ body.dark-mode .category-desc {
     background: white;
     margin: 0 -20px;
     padding: 70px 20px;
+    transition: background-color 0.3s ease; /* Added for smooth background swap */
 }
 
 body.dark-mode .alt-bg {
@@ -553,7 +563,8 @@ body.dark-mode .skill-item {
     font-weight: 600;
     font-size: 1rem;
     margin-bottom: 20px;
-    color: #333;
+    color: #333; /* Explicit light mode color */
+    transition: color 0.3s ease; /* Added: Forces the text to revert smoothly when class is removed */
 }
 
 body.dark-mode .skill-item span {
@@ -567,6 +578,7 @@ body.dark-mode .skill-item span {
     border-radius: 10px;
     overflow: hidden;
     margin-top: 15px;
+    transition: background-color 0.3s ease; /* Added */
 }
 
 body.dark-mode .skill-bar {
@@ -1909,4 +1921,5 @@ footer p {
         height: 60px;
         font-size: 28px;
     }
+    
 }
